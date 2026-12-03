@@ -1,12 +1,25 @@
 # AKTOps booking architecture: Odoo Community 19 via Elestio BYOVM on OCI
 
-**Status:** selected deployment architecture; service not yet provisioned  
+**Status:** architecture selected; deployment on HOLD; no provisioning authorised under the £0.00 OCI PAYG requirement  
 **Decision date:** 25 November 2026  
 **Repository:** `andiekobbietks/akcloud-site`  
 **ERP:** Odoo Community Edition 19  
 **Management/provisioning:** Elestio BYOVM  
 **Infrastructure:** OCI Compute VM owned in the AKTOps OCI tenancy  
 **Booking:** independently authored AKTOps Odoo addon; no OCA AGPL booking implementation
+
+## Zero-spend deployment hold
+
+**No OCI or Elestio provisioning is authorised.** The OCI tenancy is PAYG and the hard financial requirement is £0.00 actual expenditure. This architecture document records a possible future design only; it is not permission to create a VM, public IP, network resource, storage, backup, or Elestio service.
+
+Before any future deployment, obtain live evidence for:
+- tenancy-wide remaining Ampere A1 free allowance and existing shared usage;
+- remaining home-region boot/block-volume allowance and the exact boot image/licensing classification;
+- public IPv4, outbound traffic, gateway, DNS, backup and retention charges;
+- Elestio's live first-BYOVM-service price, ARM64 compatibility, storage mapping and backup inclusions;
+- OCI compartment quotas, IAM policies and the permissions of every identity able to provision resources.
+
+OCI budgets are alerts, not spending caps. Repository checks cannot guarantee zero PAYG charges. Keep the VM uncreated and Elestio disconnected until every item is verified and a separate explicit approval is recorded.
 
 ## 1. Decision
 
